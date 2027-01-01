@@ -1,0 +1,26 @@
+package dev.dylan.trainutils.client;
+import dev.dylan.trainutils.*;
+import net.createmod.ponder.api.registration.*;
+import net.createmod.ponder.api.scene.*;
+import net.createmod.catnip.math.Pointing;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.*;
+import net.minecraft.world.item.*;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.phys.*;
+public class NextPonder {
+ public static void register(PonderSceneRegistrationHelper<ResourceLocation> h){
+/*REGISTRATION*/
+ }
+ private static void page(SceneBuilder s,SceneBuildingUtil u,String id,String title,String kind,String[] texts){s.title(id,title);s.configureBasePlate(0,0,5);s.showBasePlate();s.idle(10);s.world().showSection(u.select().fromTo(0,1,0,4,8,4),Direction.DOWN);var at=new Vec3(2.5,1.7,2.5);
+  if(kind.equals("board")||kind.equals("counter")){var board=kind.equals("board")?new BlockPos(2,1,2):new BlockPos(3,2,3);s.world().modifyBlockEntity(board,InfoEntity.class,be->be.lines=new java.util.ArrayList<>(java.util.List.of("DEPARTURES","Central: Local | 240 blocks","Counter: 12 entries")));}
+  ItemStack item=switch(kind){case "trolley"->new ItemStack(NextContent.TROLLEY.get());case "megaphone"->new ItemStack(NextContent.MEGAPHONE.get());case "banana"->new ItemStack(NextContent.BANANA.get());case "juice"->new ItemStack(NextContent.JUICE.get());case "linker"->new ItemStack(NextContent.LINKER.get());default->ItemStack.EMPTY;};
+  if(!item.isEmpty()){s.world().createEntity(l->new net.minecraft.world.entity.item.ItemEntity(l,2.5,1.3,2.5,item));s.overlay().showControls(at,Pointing.DOWN,65).rightClick().withItem(item);}
+  if(kind.equals("counter")||kind.equals("fat")){var person=s.world().createEntity(l->{var p=new net.minecraft.client.player.RemotePlayer(net.createmod.catnip.levelWrappers.WrappedClientLevel.of(l),new com.mojang.authlib.GameProfile(java.util.UUID.fromString("00400000-0000-4000-8000-000000000013"),"Passenger"));p.setPos(2.5,1,.5);if(kind.equals("fat")){p.setPos(2.5,1,2.5);p.addEffect(new net.minecraft.world.effect.MobEffectInstance(NextContent.FULL,72000));}return p;});if(kind.equals("counter")){for(int i=0;i<25;i++){final double z=.5+i*.12;s.world().modifyEntity(person,e->e.setPos(2.5,1,z));s.idle(1);}s.world().modifyBlockEntity(new BlockPos(3,2,3),InfoEntity.class,be->be.lines=java.util.List.of("DEPARTURES","Counter: 13 entries"));}}
+  int n=0;for(String text:texts){s.overlay().showText(90).text(text).pointAt(at).placeNearTarget();s.idle(95);
+   if(n==0&&kind.equals("board")){for(int y=1;y<=2;y++)for(int x=1;x<=3;x++){if(x==2&&y==1)continue;var tile=new BlockPos(x,y,2);s.world().setBlock(tile,NextContent.BOARD.get().defaultBlockState(),false);s.world().showSection(u.select().position(tile),Direction.DOWN);s.idle(8);}for(int y=1;y<=2;y++)for(int x=1;x<=3;x++){var tile=new BlockPos(x,y,2);s.world().modifyBlockEntity(tile,InfoEntity.class,be->be.lines=new java.util.ArrayList<>(java.util.List.of("DEPARTURES","Central Station:","Manual Local | 48 blocks","Express | 240 blocks","Counter: 12 entries")));}s.idle(30);}
+   if(n++==0&&kind.equals("tree")){s.scaleSceneView(.7f);for(int y=2;y<7;y++){s.world().setBlock(new BlockPos(2,y,2),Blocks.JUNGLE_LOG.defaultBlockState(),false);s.world().showSection(u.select().position(2,y,2),Direction.DOWN);}for(int x=0;x<5;x++)for(int z=0;z<5;z++)if(Math.abs(x-2)+Math.abs(z-2)<=3){s.world().setBlock(new BlockPos(x,7,z),NextContent.LEAVES.get().defaultBlockState(),false);s.world().showSection(u.select().position(x,7,z),Direction.DOWN);}}
+   if(n==1&&kind.equals("press")){var coconut=s.world().createEntity(l->new net.minecraft.world.entity.item.ItemEntity(l,2.5,1.9,2.5,new ItemStack(NextContent.COCONUT.get())));s.world().modifyBlockEntity(new BlockPos(2,3,2),com.simibubi.create.content.kinetics.press.MechanicalPressBlockEntity.class,be->{be.setSpeed(64);be.getPressingBehaviour().start(com.simibubi.create.content.kinetics.press.PressingBehaviour.Mode.WORLD);});s.idle(40);s.world().modifyEntity(coconut,e->e.discard());s.world().createEntity(l->new net.minecraft.world.entity.item.ItemEntity(l,2.5,1.9,2.5,new ItemStack(NextContent.JUICE.get())));}
+  }s.idle(10);s.markAsFinished();
+ }
+}

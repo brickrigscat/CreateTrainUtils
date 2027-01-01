@@ -1,0 +1,956 @@
+[
+  {
+    "block": "white_dyed_planks",
+    "scene": "restored_white_dyed_planks",
+    "title": "White Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "orange_dyed_planks",
+    "scene": "restored_orange_dyed_planks",
+    "title": "Orange Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "magenta_dyed_planks",
+    "scene": "restored_magenta_dyed_planks",
+    "title": "Magenta Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "light_blue_dyed_planks",
+    "scene": "restored_light_blue_dyed_planks",
+    "title": "Light Blue Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "yellow_dyed_planks",
+    "scene": "restored_yellow_dyed_planks",
+    "title": "Yellow Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "lime_dyed_planks",
+    "scene": "restored_lime_dyed_planks",
+    "title": "Lime Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "pink_dyed_planks",
+    "scene": "restored_pink_dyed_planks",
+    "title": "Pink Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "gray_dyed_planks",
+    "scene": "restored_gray_dyed_planks",
+    "title": "Gray Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "light_gray_dyed_planks",
+    "scene": "restored_light_gray_dyed_planks",
+    "title": "Light Gray Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "cyan_dyed_planks",
+    "scene": "restored_cyan_dyed_planks",
+    "title": "Cyan Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "purple_dyed_planks",
+    "scene": "restored_purple_dyed_planks",
+    "title": "Purple Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "blue_dyed_planks",
+    "scene": "restored_blue_dyed_planks",
+    "title": "Blue Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "brown_dyed_planks",
+    "scene": "restored_brown_dyed_planks",
+    "title": "Brown Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "green_dyed_planks",
+    "scene": "restored_green_dyed_planks",
+    "title": "Green Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "red_dyed_planks",
+    "scene": "restored_red_dyed_planks",
+    "title": "Red Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "black_dyed_planks",
+    "scene": "restored_black_dyed_planks",
+    "title": "Black Dyed Planks",
+    "text": [
+      "Craft eight planks with a dye to make colored wood.",
+      "Right-click placed planks with a dye to recolor them. One dye is used in Survival."
+    ]
+  },
+  {
+    "block": "soil_path",
+    "scene": "restored_soil_path",
+    "title": "Soil Path",
+    "text": [
+      "Place Soil Path as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "rich_soil",
+    "scene": "restored_rich_soil",
+    "title": "Rich Soil",
+    "text": [
+      "Place Rich Soil as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "coarse_gravel",
+    "scene": "restored_coarse_gravel",
+    "title": "Coarse Gravel",
+    "text": [
+      "Place Coarse Gravel as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "pebble_path",
+    "scene": "restored_pebble_path",
+    "title": "Pebble Path",
+    "text": [
+      "Place Pebble Path as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "mossy_earth",
+    "scene": "restored_mossy_earth",
+    "title": "Mossy Earth",
+    "text": [
+      "Place Mossy Earth as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "flower_meadow",
+    "scene": "restored_flower_meadow",
+    "title": "Flower Meadow",
+    "text": [
+      "Place Flower Meadow as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "rooted_earth",
+    "scene": "restored_rooted_earth",
+    "title": "Rooted Earth",
+    "text": [
+      "Place Rooted Earth as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "rocky_earth",
+    "scene": "restored_rocky_earth",
+    "title": "Rocky Earth",
+    "text": [
+      "Place Rocky Earth as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "sandstone_path",
+    "scene": "restored_sandstone_path",
+    "title": "Sandstone Path",
+    "text": [
+      "Place Sandstone Path as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "mulch",
+    "scene": "restored_mulch",
+    "title": "Mulch",
+    "text": [
+      "Place Mulch as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "wild_grass",
+    "scene": "restored_wild_grass",
+    "title": "Wild Grass",
+    "text": [
+      "Plant on dirt or grass. These plants have no solid collision.",
+      "Use bone meal to produce another plant for landscaping."
+    ]
+  },
+  {
+    "block": "wild_fern",
+    "scene": "restored_wild_fern",
+    "title": "Wild Fern",
+    "text": [
+      "Plant on dirt or grass. These plants have no solid collision.",
+      "Use bone meal to produce another plant for landscaping."
+    ]
+  },
+  {
+    "block": "clover_patch",
+    "scene": "restored_clover_patch",
+    "title": "Clover Patch",
+    "text": [
+      "Plant on dirt or grass. These plants have no solid collision.",
+      "Use bone meal to produce another plant for landscaping."
+    ]
+  },
+  {
+    "block": "lavender_patch",
+    "scene": "restored_lavender_patch",
+    "title": "Lavender Patch",
+    "text": [
+      "Plant on dirt or grass. These plants have no solid collision.",
+      "Use bone meal to produce another plant for landscaping."
+    ]
+  },
+  {
+    "block": "autumn_leaves",
+    "scene": "restored_autumn_leaves",
+    "title": "Autumn Leaves",
+    "text": [
+      "Leaves decay when disconnected from their tree.",
+      "Use shears to collect leaves for decoration. Breaking leaves can drop a sapling."
+    ]
+  },
+  {
+    "block": "pine_needles",
+    "scene": "restored_pine_needles",
+    "title": "Pine Needles",
+    "text": [
+      "Place Pine Needles as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "mossy_stone",
+    "scene": "restored_mossy_stone",
+    "title": "Mossy Stone",
+    "text": [
+      "Place Mossy Stone as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "river_pebbles",
+    "scene": "restored_river_pebbles",
+    "title": "River Pebbles",
+    "text": [
+      "Place River Pebbles as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "red_clay_path",
+    "scene": "restored_red_clay_path",
+    "title": "Red Clay Path",
+    "text": [
+      "Place Red Clay Path as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "stone_path",
+    "scene": "restored_stone_path",
+    "title": "Stone Path",
+    "text": [
+      "Place Stone Path as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "hollow_bricks",
+    "scene": "restored_hollow_bricks",
+    "title": "Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "hollow_stone_bricks",
+    "scene": "restored_hollow_stone_bricks",
+    "title": "Hollow Stone Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "hollow_deepslate_bricks",
+    "scene": "restored_hollow_deepslate_bricks",
+    "title": "Hollow Deepslate Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "hollow_sandstone_bricks",
+    "scene": "restored_hollow_sandstone_bricks",
+    "title": "Hollow Sandstone Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "arched_window",
+    "scene": "restored_arched_window",
+    "title": "Arched Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "industrial_window",
+    "scene": "restored_industrial_window",
+    "title": "Industrial Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "station_window",
+    "scene": "restored_station_window",
+    "title": "Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "tinted_window",
+    "scene": "restored_tinted_window",
+    "title": "Tinted Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "train_seat",
+    "scene": "restored_train_seat",
+    "title": "Train Seat",
+    "text": [
+      "Place Train Seat as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "train_table",
+    "scene": "restored_train_table",
+    "title": "Train Table",
+    "text": [
+      "Place Train Table as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "overhead_luggage_rack",
+    "scene": "restored_overhead_luggage_rack",
+    "title": "Overhead Luggage Rack",
+    "text": [
+      "Place Overhead Luggage Rack as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "train_floor",
+    "scene": "restored_train_floor",
+    "title": "Train Floor",
+    "text": [
+      "Place Train Floor as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "platform_edge",
+    "scene": "restored_platform_edge",
+    "title": "Platform Edge",
+    "text": [
+      "Place Platform Edge as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "carriage_wall",
+    "scene": "restored_carriage_wall",
+    "title": "Carriage Wall",
+    "text": [
+      "Place Carriage Wall as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "train_speedometer",
+    "scene": "restored_train_speedometer_1",
+    "title": "Train Speedometer \u2014 1/5",
+    "text": [
+      "Place the meter facing the driver, glue it to the carriage, then assemble the train.",
+      "The display receives actual Create train speed from the server four times per second."
+    ]
+  },
+  {
+    "block": "train_speedometer",
+    "scene": "restored_train_speedometer_2",
+    "title": "Train Speedometer \u2014 2/5",
+    "text": [
+      "Drive manually or use a schedule. Both use the same actual train speed.",
+      "The number is blocks per second, not the speed of the driving shaft."
+    ]
+  },
+  {
+    "block": "train_speedometer",
+    "scene": "restored_train_speedometer_3",
+    "title": "Train Speedometer \u2014 3/5",
+    "text": [
+      "Before assembly, use a Create wrench to switch units.",
+      "One block per second equals 3.6 kilometers per hour."
+    ]
+  },
+  {
+    "block": "train_speedometer",
+    "scene": "restored_train_speedometer_4",
+    "title": "Train Speedometer \u2014 4/5",
+    "text": [
+      "FWD and REV show the direction of travel. STOP means the train is stationary.",
+      "The displayed number is the magnitude of the speed."
+    ]
+  },
+  {
+    "block": "train_speedometer",
+    "scene": "restored_train_speedometer_5",
+    "title": "Train Speedometer \u2014 5/5",
+    "text": [
+      "The server sends readings to players tracking the carriage.",
+      "WAIT means a fresh reading has not arrived. A disassembled meter reads zero."
+    ]
+  },
+  {
+    "block": "main_banner",
+    "scene": "restored_main_banner",
+    "title": "Main Banner",
+    "text": [
+      "Place Main Banner as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "extra_banner",
+    "scene": "restored_extra_banner",
+    "title": "Extra Banner",
+    "text": [
+      "Place Extra Banner as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "terra_banner",
+    "scene": "restored_terra_banner",
+    "title": "Terra Banner",
+    "text": [
+      "Place Terra Banner as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "maple_log",
+    "scene": "restored_maple_log",
+    "title": "Maple Log",
+    "text": [
+      "Place Maple Log as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "maple_planks",
+    "scene": "restored_maple_planks",
+    "title": "Maple Planks",
+    "text": [
+      "Place Maple Planks as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "maple_leaves",
+    "scene": "restored_maple_leaves",
+    "title": "Maple Leaves",
+    "text": [
+      "Leaves decay when disconnected from their tree.",
+      "Use shears to collect leaves for decoration. Breaking leaves can drop a sapling."
+    ]
+  },
+  {
+    "block": "maple_sapling",
+    "scene": "restored_maple_sapling",
+    "title": "Maple Sapling",
+    "text": [
+      "Craft an oak sapling with the matching dye and wheat seeds. Plant on dirt or grass.",
+      "Allow open space and light. Bone meal helps grow a real tree; harvest the wood and collect more saplings."
+    ]
+  },
+  {
+    "block": "ginkgo_log",
+    "scene": "restored_ginkgo_log",
+    "title": "Ginkgo Log",
+    "text": [
+      "Place Ginkgo Log as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "ginkgo_planks",
+    "scene": "restored_ginkgo_planks",
+    "title": "Ginkgo Planks",
+    "text": [
+      "Place Ginkgo Planks as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "ginkgo_leaves",
+    "scene": "restored_ginkgo_leaves",
+    "title": "Ginkgo Leaves",
+    "text": [
+      "Leaves decay when disconnected from their tree.",
+      "Use shears to collect leaves for decoration. Breaking leaves can drop a sapling."
+    ]
+  },
+  {
+    "block": "ginkgo_sapling",
+    "scene": "restored_ginkgo_sapling",
+    "title": "Ginkgo Sapling",
+    "text": [
+      "Craft an oak sapling with the matching dye and wheat seeds. Plant on dirt or grass.",
+      "Allow open space and light. Bone meal helps grow a real tree; harvest the wood and collect more saplings."
+    ]
+  },
+  {
+    "block": "willow_log",
+    "scene": "restored_willow_log",
+    "title": "Willow Log",
+    "text": [
+      "Place Willow Log as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "willow_planks",
+    "scene": "restored_willow_planks",
+    "title": "Willow Planks",
+    "text": [
+      "Place Willow Planks as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "willow_leaves",
+    "scene": "restored_willow_leaves",
+    "title": "Willow Leaves",
+    "text": [
+      "Leaves decay when disconnected from their tree.",
+      "Use shears to collect leaves for decoration. Breaking leaves can drop a sapling."
+    ]
+  },
+  {
+    "block": "willow_sapling",
+    "scene": "restored_willow_sapling",
+    "title": "Willow Sapling",
+    "text": [
+      "Craft an oak sapling with the matching dye and wheat seeds. Plant on dirt or grass.",
+      "Allow open space and light. Bone meal helps grow a real tree; harvest the wood and collect more saplings."
+    ]
+  },
+  {
+    "block": "white_station_window",
+    "scene": "restored_white_station_window",
+    "title": "White Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "white_hollow_bricks",
+    "scene": "restored_white_hollow_bricks",
+    "title": "White Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "orange_station_window",
+    "scene": "restored_orange_station_window",
+    "title": "Orange Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "orange_hollow_bricks",
+    "scene": "restored_orange_hollow_bricks",
+    "title": "Orange Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "magenta_station_window",
+    "scene": "restored_magenta_station_window",
+    "title": "Magenta Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "magenta_hollow_bricks",
+    "scene": "restored_magenta_hollow_bricks",
+    "title": "Magenta Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "light_blue_station_window",
+    "scene": "restored_light_blue_station_window",
+    "title": "Light Blue Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "light_blue_hollow_bricks",
+    "scene": "restored_light_blue_hollow_bricks",
+    "title": "Light Blue Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "yellow_station_window",
+    "scene": "restored_yellow_station_window",
+    "title": "Yellow Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "yellow_hollow_bricks",
+    "scene": "restored_yellow_hollow_bricks",
+    "title": "Yellow Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "lime_station_window",
+    "scene": "restored_lime_station_window",
+    "title": "Lime Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "lime_hollow_bricks",
+    "scene": "restored_lime_hollow_bricks",
+    "title": "Lime Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "pink_station_window",
+    "scene": "restored_pink_station_window",
+    "title": "Pink Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "pink_hollow_bricks",
+    "scene": "restored_pink_hollow_bricks",
+    "title": "Pink Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "gray_station_window",
+    "scene": "restored_gray_station_window",
+    "title": "Gray Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "gray_hollow_bricks",
+    "scene": "restored_gray_hollow_bricks",
+    "title": "Gray Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "light_gray_station_window",
+    "scene": "restored_light_gray_station_window",
+    "title": "Light Gray Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "light_gray_hollow_bricks",
+    "scene": "restored_light_gray_hollow_bricks",
+    "title": "Light Gray Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "cyan_station_window",
+    "scene": "restored_cyan_station_window",
+    "title": "Cyan Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "cyan_hollow_bricks",
+    "scene": "restored_cyan_hollow_bricks",
+    "title": "Cyan Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "purple_station_window",
+    "scene": "restored_purple_station_window",
+    "title": "Purple Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "purple_hollow_bricks",
+    "scene": "restored_purple_hollow_bricks",
+    "title": "Purple Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "blue_station_window",
+    "scene": "restored_blue_station_window",
+    "title": "Blue Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "blue_hollow_bricks",
+    "scene": "restored_blue_hollow_bricks",
+    "title": "Blue Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "brown_station_window",
+    "scene": "restored_brown_station_window",
+    "title": "Brown Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "brown_hollow_bricks",
+    "scene": "restored_brown_hollow_bricks",
+    "title": "Brown Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "green_station_window",
+    "scene": "restored_green_station_window",
+    "title": "Green Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "green_hollow_bricks",
+    "scene": "restored_green_hollow_bricks",
+    "title": "Green Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "red_station_window",
+    "scene": "restored_red_station_window",
+    "title": "Red Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "red_hollow_bricks",
+    "scene": "restored_red_hollow_bricks",
+    "title": "Red Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "black_station_window",
+    "scene": "restored_black_station_window",
+    "title": "Black Station Window",
+    "text": [
+      "Place industrial windows in station walls or train carriages.",
+      "The metal frame surrounds transparent glass. Glue the window to a carriage before assembly."
+    ]
+  },
+  {
+    "block": "black_hollow_bricks",
+    "scene": "restored_black_hollow_bricks",
+    "title": "Black Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  },
+  {
+    "block": "carriage_handrail",
+    "scene": "restored_carriage_handrail",
+    "title": "Carriage Handrail",
+    "text": [
+      "Place Carriage Handrail as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "brass_handrail",
+    "scene": "restored_brass_handrail",
+    "title": "Brass Handrail",
+    "text": [
+      "Place Brass Handrail as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "platform_slab",
+    "scene": "restored_platform_slab",
+    "title": "Platform Slab",
+    "text": [
+      "Place Platform Slab as part of your station or landscape.",
+      "Use the recipe book for crafting. Mine the block to move it to another build."
+    ]
+  },
+  {
+    "block": "copper_hollow_bricks",
+    "scene": "restored_copper_hollow_bricks",
+    "title": "Copper Hollow Bricks",
+    "text": [
+      "Place hollow bricks to build industrial walls and vents.",
+      "The open center is real model and collision geometry. The solid frame still supports your build."
+    ]
+  }
+]

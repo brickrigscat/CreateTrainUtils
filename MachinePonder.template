@@ -1,0 +1,22 @@
+package dev.dylan.trainutils.client;
+import dev.dylan.trainutils.*;import net.createmod.ponder.api.registration.*;import net.createmod.ponder.api.scene.*;import net.createmod.catnip.math.Pointing;import net.minecraft.core.*;import net.minecraft.resources.ResourceLocation;import net.minecraft.world.item.*;import net.minecraft.world.phys.*;
+public class MachinePonder{
+ public static void register(PonderSceneRegistrationHelper<ResourceLocation> h){/*REG*/}
+
+ private static void page(SceneBuilder s,SceneBuildingUtil u,String name,String id,String title,String[] texts,int chapter){
+  s.title(id,title);s.configureBasePlate(0,0,5);s.showBasePlate();if(name.equals("shaft_signal"))s.scaleSceneView(.65f);s.idle(10);s.world().showSection(u.select().fromTo(0,1,0,4,8,4),Direction.DOWN);s.idle(15);BlockPos p=new BlockPos(2,name.equals("platform_fan")?3:1,2);Vec3 center=Vec3.atCenterOf(p);
+  if(name.equals("shaft_signal"))s.world().modifyBlockEntity(p,MachineEntity.class,be->{be.height=3;be.arm=2;});
+  if(name.equals("platform_fan"))s.world().modifyBlockEntity(p,MachineEntity.class,be->be.setSpeed(64));
+  if(!java.util.List.of("platform_fan","station_lamp","mailbox","banana_peel_sign","rotating_door","coconut_cracker","juice_dispenser","shaft_signal").contains(name))s.world().createEntity(l->new net.minecraft.world.entity.item.ItemEntity(l,2.5,2.1,2.5,new ItemStack(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(TrainUtils.id(name)))));
+  for(int i=0;i<texts.length;i++){
+   s.overlay().showText(80).text(texts[i]).pointAt(center).placeNearTarget();
+   var controls=s.overlay().showControls(center,Pointing.DOWN,45).rightClick();
+   if(name.equals("shaft_signal")){if(chapter>=2){controls.withItem(com.simibubi.create.AllItems.WRENCH.asStack());if(chapter==3)controls.whileSneaking();s.world().modifyBlockEntity(p,MachineEntity.class,be->{if(chapter==2)be.height=4;if(chapter==3)be.arm=3;});}for(int j=0;j<=18;j++){final float angle=j*5;s.world().modifyBlockEntity(p,MachineEntity.class,be->{be.previousAngle=be.angle;be.angle=angle;});s.idle(2);}s.world().modifyBlock(p,state->state.setValue(MachineBlock.OPEN,true),false);s.effects().indicateRedstone(p);s.idle(50);}
+   else if(name.equals("coconut_cracker")){controls.withItem(new ItemStack(NextContent.COCONUT.get()));s.world().modifyBlockEntity(p,MachineEntity.class,be->be.stored=new ItemStack(NextContent.COCONUT.get()));for(int j=0;j<=16;j++){final int progress=j*5;s.world().modifyBlockEntity(p,MachineEntity.class,be->be.progress=progress);s.idle(3);}s.world().modifyBlockEntity(p,MachineEntity.class,be->{be.stored=ItemStack.EMPTY;be.progress=0;});s.world().createEntity(l->new net.minecraft.world.entity.item.ItemEntity(l,2.5,1.5,1.5,new ItemStack(MachineContent.FLESH.get(),2)));s.idle(40);}
+   else if(name.equals("rotating_door")){var visitor=s.world().createEntity(l->{var v=new net.minecraft.client.player.RemotePlayer(net.createmod.catnip.levelWrappers.WrappedClientLevel.of(l),new com.mojang.authlib.GameProfile(java.util.UUID.randomUUID(),"Station Visitor"));v.setPos(.5,1,2.5);return v;});s.world().modifyBlock(p,b->b.setValue(MachineBlock.OPEN,true),false);for(int j=0;j<=18;j++){final float angle=j*5;final double x=.5+j*.22;s.world().modifyEntity(visitor,e->e.setPos(x,1,2.5));s.world().modifyBlockEntity(p,MachineEntity.class,be->{be.previousAngle=be.angle;be.angle=angle;});s.idle(3);}s.overlay().chaseBoundingBoxOutline(net.createmod.ponder.api.PonderPalette.GREEN,"passable",new AABB(p).expandTowards(0,1,0),35);s.idle(35);s.world().modifyEntity(visitor,e->e.discard());s.world().modifyBlock(p,b->b.setValue(MachineBlock.OPEN,false),false);}
+   else if(name.equals("juice_dispenser")){controls.withItem(new ItemStack(i==0?NextContent.JUICE.get():Items.GLASS_BOTTLE));s.world().modifyBlockEntity(p,MachineEntity.class,be->{be.juice=8;be.progress=10;});s.idle(90);}
+   else if(name.equals("station_lamp")){s.world().modifyBlock(p,b->b.cycle(StationLampBlock.LIT),false);s.idle(90);}
+   else s.idle(90);
+  }s.markAsFinished();
+ }
+}

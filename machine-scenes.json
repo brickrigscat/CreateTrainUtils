@@ -1,0 +1,109 @@
+[
+  {
+    "item": "platform_fan",
+    "title": "Platform Fan",
+    "texts": [
+      "Mount the fan overhead. Connect a Create shaft to its TOP socket.",
+      "Supply rotation: the brass blades spin faster at higher RPM.",
+      "Air pushes players and loose items down within four blocks. Solid blocks stop the airflow."
+    ]
+  },
+  {
+    "item": "station_lamp",
+    "title": "Station Lamp",
+    "texts": [
+      "Place a brass station lamp on the floor or hang it from a ceiling.",
+      "Right-click with an empty hand to switch the lamp on or off. The lit lamp emits light level 15."
+    ]
+  },
+  {
+    "item": "luggage_label",
+    "title": "Lost Luggage Label",
+    "texts": [
+      "Right-click the label and write a name, then Save.",
+      "Drag the saved label onto a luggage trolley in your inventory. One label is used; the stored luggage is preserved."
+    ]
+  },
+  {
+    "item": "letter",
+    "title": "Letter",
+    "texts": [
+      "Right-click a letter to write up to four lines. Save keeps it editable.",
+      "Seal your letter to prevent further edits. Anyone holding it can still read it.",
+      "Put the physical letter in a mailbox for another player to collect."
+    ]
+  },
+  {
+    "item": "mailbox",
+    "title": "Mailbox",
+    "texts": [
+      "Right-click the mailbox to open its 27 storage slots.",
+      "Place letters, parcels or ordinary items inside. Other players can collect them here.",
+      "Contents persist; breaking the mailbox drops its contents. This is local storage, not automatic remote delivery."
+    ]
+  },
+  {
+    "item": "popcorn",
+    "title": "Popcorn",
+    "texts": [
+      "Smelt wheat in a furnace to make a carton of popcorn.",
+      "Hold right-click to eat: five hunger points. Stock it in your station vending machine."
+    ]
+  },
+  {
+    "item": "banana_peel_sign",
+    "title": "Banana Peel Warning Sign",
+    "texts": [
+      "Place this folding warning sign beside your station snack stand.",
+      "The banana picture warns visitors. This is decoration; it does not make players slip."
+    ]
+  },
+  {
+    "item": "rotating_door",
+    "title": "Rotating Door",
+    "texts": [
+      "Place the door with two clear blocks of height. One item builds the complete door.",
+      "Walk into its entrance or right-click: the glass leaves turn and let you pass.",
+      "While anyone occupies the doorway it stays passable. Collision returns only after everyone leaves.",
+      "An optional shaft BELOW the door drives continuous rotation. Removing either half removes the whole door."
+    ]
+  },
+  {
+    "item": "coconut_cracker",
+    "title": "Coconut Cracker",
+    "texts": [
+      "Insert ONE coconut by right-clicking the cracker.",
+      "Connect rotation to the shaft socket at the BACK. Faster rotation cracks faster.",
+      "The moving jaws crack one coconut into TWO coconut flesh pieces. No rotation means no progress.",
+      "Eat the flesh or use a Create Mechanical Press to produce coconut juice."
+    ]
+  },
+  {
+    "item": "juice_dispenser",
+    "title": "Juice Dispenser Tap",
+    "texts": [
+      "Load coconut juice into the dispenser: up to sixteen servings. Your empty bottle is returned.",
+      "Use an empty glass bottle on the tap. The handle moves and one stored serving is poured.",
+      "No free refills: each bottle uses exactly one serving. Breaking the dispenser returns stored juice."
+    ]
+  },
+  {
+    "item": "shaft_signal",
+    "title": "Shaft-operated Train Signal",
+    "texts": [
+      "Connect a shaft to the BACK of the signal gearbox. This arm is driven by rotation, not a timer.",
+      "Positive rotation raises the arm; reverse rotation lowers it. Stop the shaft to hold its position.",
+      "Use a Create wrench to choose pole height: one to eight blocks. Clear the space above first.",
+      "Sneak with the wrench to choose arm length: one to four blocks. Leave room for its sweep.",
+      "Fully raised gives strength 15 redstone. Use that output with your station controls; this is not an automatic track signal."
+    ]
+  },
+  {
+    "item": "coconut_flesh",
+    "title": "Coconut Flesh",
+    "texts": [
+      "Crack a coconut with the Coconut Cracker for two pieces. Hand crafting gives one.",
+      "Eat the flesh or put it beneath a Mechanical Press to make coconut juice."
+    ]
+  }
+]

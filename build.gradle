@@ -1,0 +1,29 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+version = '1.6.2'
+group = 'dev.dylan.trainutils'
+base { archivesName = 'trainutils' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(21); withSourcesJar() }
+repositories {
+    maven { url = 'https://maven.createmod.net' }
+    maven { url = 'https://maven.ithundxr.dev/snapshots' }
+}
+neoForge {
+    version = '21.1.219'
+    runs {
+        client { client(); systemProperty 'trainutils.smokeArtFix', project.findProperty('artfix') ?: 'false'; systemProperty 'trainutils.smokeRestored', project.findProperty('restored') ?: 'false'; systemProperty 'trainutils.smokeBoard', project.findProperty('board') ?: 'false'; systemProperty 'trainutils.smokeMachines', project.findProperty('machines') ?: 'false'; systemProperty 'trainutils.smokeArt', project.findProperty('art') ?: 'false'; systemProperty 'trainutils.smokeNextVisual', project.findProperty('nextVisual') ?: 'false'; systemProperty 'trainutils.smokeNextOnly', project.findProperty('nextOnly') ?: 'false'; systemProperty 'trainutils.smokeExpansionOnly', project.findProperty('expansionOnly') ?: 'false'; systemProperty 'trainutils.smokeCheckerOnly', project.findProperty('checkerOnly') ?: 'false'; systemProperty 'trainutils.smokeStationOnly', project.findProperty('stationOnly') ?: 'false'; systemProperty 'trainutils.smoke', project.findProperty('smoke') ?: 'false' }
+        gameTestServer { type = 'gameTestServer'; systemProperty 'neoforge.enabledGameTestNamespaces', 'trainutils' }
+        server { server(); programArgument '--nogui' }
+    }
+    mods { trainutils { sourceSet sourceSets.main } }
+}
+dependencies {
+    implementation('com.simibubi.create:create-1.21.1:6.0.10-280:slim') { transitive = false }
+    implementation 'net.createmod.ponder:ponder-neoforge:1.0.82+mc1.21.1'
+    compileOnly 'dev.engine-room.flywheel:flywheel-neoforge-api-1.21.1:1.0.6'
+    runtimeOnly 'dev.engine-room.flywheel:flywheel-neoforge-1.21.1:1.0.6'
+    implementation 'com.tterrag.registrate:Registrate:MC1.21-1.3.0+67'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

@@ -1,0 +1,185 @@
+[
+  {
+    "id": "board_1",
+    "kind": "board",
+    "items": [
+      "departure_board"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "board_2",
+    "kind": "board",
+    "items": [
+      "departure_board"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "board_3",
+    "kind": "counter",
+    "items": [
+      "departure_board"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "board_4",
+    "kind": "board",
+    "items": [
+      "departure_board"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "board_5",
+    "kind": "board",
+    "items": [
+      "departure_board"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "trolley_1",
+    "kind": "trolley",
+    "items": [
+      "luggage_trolley"
+    ],
+    "duration": 300
+  },
+  {
+    "id": "trolley_2",
+    "kind": "trolley",
+    "items": [
+      "luggage_trolley"
+    ],
+    "duration": 300
+  },
+  {
+    "id": "trolley_3",
+    "kind": "trolley",
+    "items": [
+      "luggage_trolley"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "trolley_4",
+    "kind": "trolley",
+    "items": [
+      "luggage_trolley"
+    ],
+    "duration": 300
+  },
+  {
+    "id": "trolley_5",
+    "kind": "trolley",
+    "items": [
+      "luggage_trolley"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "coconut_1",
+    "kind": "tree",
+    "items": [
+      "coconut",
+      "coconut_sapling",
+      "coconut_leaves",
+      "coconut_juice"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "coconut_2",
+    "kind": "fat",
+    "items": [
+      "coconut",
+      "coconut_sapling",
+      "coconut_leaves",
+      "coconut_juice"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "coconut_3",
+    "kind": "press",
+    "items": [
+      "coconut",
+      "coconut_sapling",
+      "coconut_leaves",
+      "coconut_juice"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "coconut_4",
+    "kind": "juice",
+    "items": [
+      "coconut",
+      "coconut_sapling",
+      "coconut_leaves",
+      "coconut_juice"
+    ],
+    "duration": 300
+  },
+  {
+    "id": "coconut_5",
+    "kind": "fat",
+    "items": [
+      "coconut",
+      "coconut_sapling",
+      "coconut_leaves",
+      "coconut_juice"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "passenger_counter",
+    "kind": "counter",
+    "items": [
+      "passenger_counter"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "lost_and_found",
+    "kind": "lost",
+    "items": [
+      "lost_and_found"
+    ],
+    "duration": 400
+  },
+  {
+    "id": "lost_and_found_pole",
+    "kind": "lostpole",
+    "items": [
+      "lost_and_found_pole"
+    ],
+    "duration": 300
+  },
+  {
+    "id": "megaphone",
+    "kind": "megaphone",
+    "items": [
+      "megaphone"
+    ],
+    "duration": 500
+  },
+  {
+    "id": "banana",
+    "kind": "banana",
+    "items": [
+      "banana"
+    ],
+    "duration": 300
+  },
+  {
+    "id": "station_linker",
+    "kind": "linker",
+    "items": [
+      "station_linker"
+    ],
+    "duration": 400
+  }
+]
