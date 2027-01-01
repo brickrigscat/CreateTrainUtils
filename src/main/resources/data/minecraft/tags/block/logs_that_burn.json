@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "trainutils:maple_log",
+    "trainutils:ginkgo_log",
+    "trainutils:willow_log"
+  ]
+}

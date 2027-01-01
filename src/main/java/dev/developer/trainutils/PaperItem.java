@@ -1,0 +1,10 @@
+package dev.dylan.trainutils;
+import java.util.*;import net.minecraft.core.component.DataComponents;import net.minecraft.nbt.CompoundTag;import net.minecraft.network.chat.Component;import net.minecraft.world.*;import net.minecraft.world.entity.player.Player;import net.minecraft.world.item.*;import net.minecraft.world.item.component.CustomData;import net.minecraft.world.level.Level;import net.neoforged.neoforge.network.PacketDistributor;
+public class PaperItem extends Item{
+ public final boolean label;
+ public PaperItem(Properties p,boolean label){super(p);this.label=label;}
+ public static CompoundTag data(ItemStack s){return s.getOrDefault(DataComponents.CUSTOM_DATA,CustomData.EMPTY).copyTag();}
+ public static boolean applyLabel(ItemStack label,ItemStack luggage,Player p){if(!label.is(MachineContent.LABEL.get()))return false;String text=data(label).getString("Text").trim();if(text.isEmpty())return false;luggage.set(DataComponents.CUSTOM_NAME,Component.literal(text));if(!p.isCreative())label.shrink(1);return true;}
+ @Override public InteractionResultHolder<ItemStack> use(Level l,Player p,InteractionHand hand){var s=p.getItemInHand(hand);if(p instanceof net.minecraft.server.level.ServerPlayer sp){var d=data(s);UUID id=UUID.randomUUID();d.putUUID("EditId",id);s.set(DataComponents.CUSTOM_DATA,CustomData.of(d));PacketDistributor.sendToPlayer(sp,new PaperNetwork.Open(hand==InteractionHand.OFF_HAND,label,d.getString("Text"),d.getBoolean("Sealed"),id));}return InteractionResultHolder.sidedSuccess(s,l.isClientSide);}
+ @Override public void appendHoverText(ItemStack s,TooltipContext c,List<Component> lines,TooltipFlag f){var d=data(s);String t=d.getString("Text");lines.add(Component.literal(label?"Right-click to write; drag label onto a trolley.":d.getBoolean("Sealed")?"Sealed letter. Right-click to read.":"Right-click to write or seal your letter."));if(!t.isBlank())lines.add(Component.literal(t.length()>64?t.substring(0,64)+"…":t));if(d.contains("Author"))lines.add(Component.literal("From: "+d.getString("Author")));}
+}

@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" M ", "MCM", " R "], "key": {"M": {"item": "minecraft:iron_ingot"}, "C": {"item": "minecraft:oak_sign"}, "R": {"item": "minecraft:redstone"}}, "result": {"id": "trainutils:lost_and_found_pole", "count": 1}}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "trainutils:coconut_leaves",
+    "trainutils:maple_leaves",
+    "trainutils:ginkgo_leaves",
+    "trainutils:willow_leaves"
+  ]
+}

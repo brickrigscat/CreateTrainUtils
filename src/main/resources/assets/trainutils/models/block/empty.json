@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "particle": "trainutils:block/casing"
+  },
+  "elements": [],
+  "parent": "minecraft:block/block"
+}

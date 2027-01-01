@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "facing=north,powered=false,half=lower": {
+      "model": "trainutils:block/security_detector_lower_0",
+      "y": 0
+    },
+    "facing=east,powered=false,half=lower": {
+      "model": "trainutils:block/security_detector_lower_0",
+      "y": 90
+    },
+    "facing=south,powered=false,half=lower": {
+      "model": "trainutils:block/security_detector_lower_0",
+      "y": 180
+    },
+    "facing=west,powered=false,half=lower": {
+      "model": "trainutils:block/security_detector_lower_0",
+      "y": 270
+    },
+    "facing=north,powered=true,half=lower": {
+      "model": "trainutils:block/security_detector_lower_1",
+      "y": 0
+    },
+    "facing=east,powered=true,half=lower": {
+      "model": "trainutils:block/security_detector_lower_1",
+      "y": 90
+    },
+    "facing=south,powered=true,half=lower": {
+      "model": "trainutils:block/security_detector_lower_1",
+      "y": 180
+    },
+    "facing=west,powered=true,half=lower": {
+      "model": "trainutils:block/security_detector_lower_1",
+      "y": 270
+    },
+    "facing=north,powered=false,half=upper": {
+      "model": "trainutils:block/security_detector_upper_0",
+      "y": 0
+    },
+    "facing=east,powered=false,half=upper": {
+      "model": "trainutils:block/security_detector_upper_0",
+      "y": 90
+    },
+    "facing=south,powered=false,half=upper": {
+      "model": "trainutils:block/security_detector_upper_0",
+      "y": 180
+    },
+    "facing=west,powered=false,half=upper": {
+      "model": "trainutils:block/security_detector_upper_0",
+      "y": 270
+    },
+    "facing=north,powered=true,half=upper": {
+      "model": "trainutils:block/security_detector_upper_1",
+      "y": 0
+    },
+    "facing=east,powered=true,half=upper": {
+      "model": "trainutils:block/security_detector_upper_1",
+      "y": 90
+    },
+    "facing=south,powered=true,half=upper": {
+      "model": "trainutils:block/security_detector_upper_1",
+      "y": 180
+    },
+    "facing=west,powered=true,half=upper": {
+      "model": "trainutils:block/security_detector_upper_1",
+      "y": 270
+    }
+  }
+}

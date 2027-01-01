@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_pane"
+    },
+    {
+      "item": "minecraft:yellow_dye"
+    },
+    {
+      "item": "create:brass_nugget"
+    }
+  ],
+  "result": {
+    "id": "trainutils:yellow_station_window",
+    "count": 4
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "create:item/wrench/item",
+  "loader": "neoforge:composite",
+  "textures": {
+    "particle": "trainutils:item/creative_wrench"
+  },
+  "children": {
+    "wrench": {
+      "parent": "create:item/wrench/item",
+      "textures": {
+        "5": "trainutils:item/creative_wrench",
+        "particle": "trainutils:item/creative_wrench"
+      }
+    },
+    "gear": {
+      "parent": "create:item/wrench/gear",
+      "textures": {
+        "5": "trainutils:item/creative_wrench"
+      }
+    },
+    "train": {
+      "parent": "trainutils:item/wrench_train"
+    }
+  }
+}

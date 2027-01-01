@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "trainutils:block/wood",
+    "end": "trainutils:block/maple_end_original"
+  }
+}

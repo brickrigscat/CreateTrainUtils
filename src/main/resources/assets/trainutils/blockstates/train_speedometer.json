@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "trainutils:block/train_speedometer",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "trainutils:block/train_speedometer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "trainutils:block/train_speedometer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "trainutils:block/train_speedometer",
+      "y": 270
+    }
+  }
+}

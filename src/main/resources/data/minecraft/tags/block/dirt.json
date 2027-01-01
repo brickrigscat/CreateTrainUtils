@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "trainutils:rich_soil",
+    "trainutils:mossy_earth",
+    "trainutils:flower_meadow",
+    "trainutils:rooted_earth"
+  ]
+}

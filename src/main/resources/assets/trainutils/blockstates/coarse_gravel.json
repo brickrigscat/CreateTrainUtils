@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "trainutils:block/coarse_gravel"
+    }
+  }
+}

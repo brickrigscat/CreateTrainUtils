@@ -1,0 +1,88 @@
+{
+  "textures": {
+    "main": "trainutils:block/extra_banner",
+    "frame": "trainutils:block/brass",
+    "glass": "trainutils:block/extra_banner",
+    "particle": "trainutils:block/extra_banner"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        0,
+        7
+      ],
+      "to": [
+        9,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frame",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#frame",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#frame",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#frame",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#frame",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#frame",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        3,
+        8
+      ],
+      "to": [
+        14,
+        15,
+        8.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#main",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#main",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#main",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#main",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#main",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#main",
+          "cullface": "down"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout",
+  "parent": "minecraft:block/block"
+}

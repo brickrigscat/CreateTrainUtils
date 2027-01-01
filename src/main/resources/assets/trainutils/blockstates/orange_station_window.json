@@ -1,0 +1,85 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "trainutils:block/orange_station_window_post"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "true"
+          },
+          {
+            "north": "false",
+            "south": "false",
+            "east": "false",
+            "west": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "trainutils:block/orange_station_window_side",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "true"
+          },
+          {
+            "north": "false",
+            "south": "false",
+            "east": "false",
+            "west": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "trainutils:block/orange_station_window_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "true"
+          },
+          {
+            "north": "false",
+            "south": "false",
+            "east": "false",
+            "west": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "trainutils:block/orange_station_window_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "west": "true"
+          },
+          {
+            "north": "false",
+            "south": "false",
+            "east": "false",
+            "west": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "trainutils:block/orange_station_window_side",
+        "y": 270
+      }
+    }
+  ]
+}

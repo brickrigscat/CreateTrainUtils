@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" M ", "MCM", " R "], "key": {"M": {"item": "create:brass_ingot"}, "C": {"item": "create:track_observer"}, "R": {"item": "minecraft:redstone"}}, "result": {"id": "trainutils:departure_detector", "count": 1}}

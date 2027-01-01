@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "trainutils:block/departure_detector_0"
+    },
+    "powered=true": {
+      "model": "trainutils:block/departure_detector_1"
+    }
+  }
+}

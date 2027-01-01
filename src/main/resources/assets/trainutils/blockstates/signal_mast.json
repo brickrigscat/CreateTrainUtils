@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "offset=1": {
+      "model": "trainutils:block/machine_empty"
+    },
+    "offset=2": {
+      "model": "trainutils:block/machine_empty"
+    },
+    "offset=3": {
+      "model": "trainutils:block/machine_empty"
+    },
+    "offset=4": {
+      "model": "trainutils:block/machine_empty"
+    },
+    "offset=5": {
+      "model": "trainutils:block/machine_empty"
+    },
+    "offset=6": {
+      "model": "trainutils:block/machine_empty"
+    },
+    "offset=7": {
+      "model": "trainutils:block/machine_empty"
+    }
+  }
+}

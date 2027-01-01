@@ -1,0 +1,49 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "frame": "trainutils:block/painted_metal_original",
+    "glass": "trainutils:block/glass_original",
+    "particle": "trainutils:block/painted_metal_original"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        0,
+        7
+      ],
+      "to": [
+        9,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frame",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#frame",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#frame",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#frame",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#frame",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#frame",
+          "tintindex": 0
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

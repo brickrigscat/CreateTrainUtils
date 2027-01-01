@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "trainutils:block/platform_slab"
+    },
+    "type=top": {
+      "model": "trainutils:block/platform_slab_top"
+    },
+    "type=double": {
+      "model": "trainutils:block/platform_slab_double"
+    }
+  }
+}

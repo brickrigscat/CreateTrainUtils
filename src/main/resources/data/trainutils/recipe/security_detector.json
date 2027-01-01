@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" M ", "MCM", " R "], "key": {"M": {"item": "minecraft:iron_ingot"}, "C": {"item": "minecraft:tripwire_hook"}, "R": {"item": "minecraft:redstone"}}, "result": {"id": "trainutils:security_detector", "count": 1}}

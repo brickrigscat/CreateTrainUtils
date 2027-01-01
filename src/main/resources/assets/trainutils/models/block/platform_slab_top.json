@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "top": "trainutils:block/train_floor",
+    "bottom": "trainutils:block/train_floor",
+    "side": "trainutils:block/train_floor"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "trainutils:maple_log"
+    }
+  ],
+  "result": {
+    "id": "trainutils:maple_planks",
+    "count": 4
+  }
+}

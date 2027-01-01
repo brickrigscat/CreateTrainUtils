@@ -1,0 +1,161 @@
+{
+  "textures": {
+    "clay": "trainutils:block/clay_original",
+    "particle": "trainutils:block/clay_original"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#clay",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        12,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#clay",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        4,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#clay",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        4,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#clay",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#clay",
+          "tintindex": 0
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

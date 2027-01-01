@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "trainutils:train_floor"
+    }
+  ],
+  "result": {
+    "id": "trainutils:platform_slab",
+    "count": 2
+  }
+}

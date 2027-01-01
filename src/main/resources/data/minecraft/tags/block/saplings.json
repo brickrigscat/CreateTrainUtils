@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "trainutils:coconut_sapling",
+    "trainutils:maple_sapling",
+    "trainutils:ginkgo_sapling",
+    "trainutils:willow_sapling"
+  ]
+}

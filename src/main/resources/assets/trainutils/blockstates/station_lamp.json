@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "lit=false,hanging=false": {
+      "model": "trainutils:block/station_lamp_0",
+      "x": 0
+    },
+    "lit=false,hanging=true": {
+      "model": "trainutils:block/station_lamp_0",
+      "x": 180
+    },
+    "lit=true,hanging=false": {
+      "model": "trainutils:block/station_lamp_1",
+      "x": 0
+    },
+    "lit=true,hanging=true": {
+      "model": "trainutils:block/station_lamp_1",
+      "x": 180
+    }
+  }
+}

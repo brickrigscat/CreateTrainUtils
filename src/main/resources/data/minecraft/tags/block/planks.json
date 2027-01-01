@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "trainutils:maple_planks",
+    "trainutils:ginkgo_planks",
+    "trainutils:willow_planks",
+    "trainutils:white_dyed_planks",
+    "trainutils:orange_dyed_planks",
+    "trainutils:magenta_dyed_planks",
+    "trainutils:light_blue_dyed_planks",
+    "trainutils:yellow_dyed_planks",
+    "trainutils:lime_dyed_planks",
+    "trainutils:pink_dyed_planks",
+    "trainutils:gray_dyed_planks",
+    "trainutils:light_gray_dyed_planks",
+    "trainutils:cyan_dyed_planks",
+    "trainutils:purple_dyed_planks",
+    "trainutils:blue_dyed_planks",
+    "trainutils:brown_dyed_planks",
+    "trainutils:green_dyed_planks",
+    "trainutils:red_dyed_planks",
+    "trainutils:black_dyed_planks"
+  ]
+}

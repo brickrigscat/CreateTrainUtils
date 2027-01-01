@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.dylan.trainutils.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TrainRelocatorMixin",
+    "ContraptionWrenchMixin",
+    "CreativeBannerMixin",
+    "CreativeScreenAccess"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
